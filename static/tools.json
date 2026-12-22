@@ -151,7 +151,7 @@
         "external": true,
         "stack": ["JavaScript"],
         "repo": "vision",
-        "topics": ["3d-scanning", "webxr", "webgpu", "photogrammetry"]
+        "topics": ["3d-scanning", "webxr", "webgpu", "3d-reconstruction"]
     },
     {
         "id": "qr-detector",
