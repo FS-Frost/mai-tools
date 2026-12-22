@@ -140,6 +140,20 @@
         "topics": ["openapi", "go", "code-generator", "cli"]
     },
     {
+        "id": "vision",
+        "name": "Vision",
+        "description": {
+            "en": "3D room scanner in the browser: builds a full-color mesh from your phone camera (WebXR + WebGPU) and exports it to .glb.",
+            "es": "Escáner 3D de habitaciones en el navegador: construye una malla con color real desde la cámara del teléfono (WebXR + WebGPU) y la exporta a .glb."
+        },
+        "category": "Images",
+        "href": "https://fs-frost.github.io/vision",
+        "external": true,
+        "stack": ["JavaScript"],
+        "repo": "vision",
+        "topics": ["3d-scanning", "webxr", "webgpu", "photogrammetry"]
+    },
+    {
         "id": "qr-detector",
         "name": { "en": "QR Detector", "es": "Detector de QR" },
         "description": {
@@ -218,6 +232,20 @@
         "stack": ["Svelte"],
         "repo": "mai-docs",
         "topics": ["office", "documents", "spreadsheet", "presentations", "pwa", "offline-first", "svelte"]
+    },
+    {
+        "id": "pidief",
+        "name": "Pidief",
+        "description": {
+            "en": "Free PDF tools that run in your browser: merge, split, compress, convert to Word and sign. Files never leave your device.",
+            "es": "Herramientas PDF gratuitas que corren en tu navegador: unir, separar, comprimir, convertir a Word y firmar. Los archivos nunca salen de tu dispositivo."
+        },
+        "category": "Productivity",
+        "href": "https://fs-frost.github.io/pidief",
+        "external": true,
+        "stack": ["Svelte"],
+        "repo": "pidief",
+        "topics": ["pdf", "pdf-tools", "pwa", "offline-first", "svelte"]
     },
     {
         "id": "sql-playground",
