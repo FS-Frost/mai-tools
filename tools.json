@@ -182,20 +182,6 @@
         "topics": ["go", "wallpaper", "cli", "windows"]
     },
     {
-        "id": "img2rgba",
-        "name": { "en": "Image → RGBA", "es": "Imagen → RGBA" },
-        "description": {
-            "en": "Convert images to plain RGBA data.",
-            "es": "Convierte imágenes a datos RGBA planos."
-        },
-        "category": "Images",
-        "href": "https://github.com/FS-Frost/img2rgba",
-        "external": true,
-        "stack": ["TypeScript"],
-        "repo": "img2rgba",
-        "topics": ["image", "rgba", "converter", "typescript"]
-    },
-    {
         "id": "text.removeBreakLines",
         "name": { "en": "Remove Break Lines", "es": "Quitar saltos de línea" },
         "description": {
