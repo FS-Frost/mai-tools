@@ -23,7 +23,7 @@ Push to `main` deploys via `.github/workflows/main.yml` (rewrites `<base href>` 
 
 ## Rules
 
-- `static/tools.json` is the **single source of truth** shared with the GitHub profile (`FS-Frost/fs-frost`, `scripts/generate-readme.ts`). Keep its shape stable: `id`, `name`, `description`, `category`, `href`, `external`, `stack`, plus optional `repo` (GitHub repo name) and `topics`. Changing field names breaks the profile scripts.
+- `static/tools.json` is the **single source of truth** shared with the GitHub profile (`FS-Frost/fs-frost`, `scripts/generate-readme.ts`). Keep its shape stable: `id`, `name`, `description`, `category`, `href`, `external`, `stack`, plus optional `repo` (GitHub repo name), `topics` and `featured` (positive integer: rank in the profile's Featured section, 1 = first; omit to not feature). Changing field names breaks the profile scripts.
 - `repo` + `topics` + the English `description` are pushed to each GitHub repo by `fs-frost/scripts/sync-repos.ts` (run manually). Topics must be lowercase, digits and hyphens, max 50 chars (validated in `tools.ts`).
 - Every user-visible string goes through `t()` or `localize()`; never hardcode English in components. Add keys to both `en` and `es` (the `Text` type enforces it).
 - Locale always starts as `"en"` and the saved choice is applied in `onMount` (`+layout.svelte`). Do not read `localStorage` during init: the HTML is prerendered and hydration would mismatch.

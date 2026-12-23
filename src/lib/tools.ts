@@ -46,6 +46,8 @@ export const Tool = z.object({
     repo: z.string().optional(),
     /** GitHub topics, synced to the repo by the profile's scripts/sync-repos.ts. */
     topics: z.array(z.string().regex(/^[a-z0-9][a-z0-9-]{0,49}$/)).optional(),
+    /** Rank in the GitHub profile's Featured section (1 = first); omit to not feature. */
+    featured: z.number().int().positive().optional(),
 });
 
 export type Tool = z.infer<typeof Tool>;
