@@ -9,7 +9,7 @@
         "category": "AI",
         "href": "https://fs-frost.github.io/mai-chat",
         "external": true,
-        "featured": 4,
+        "featured": 3,
         "stack": ["Svelte"],
         "repo": "mai-chat",
         "topics": ["ai", "llm", "webgpu", "svelte"]
@@ -38,7 +38,7 @@
         "category": "Learning",
         "href": "https://fs-frost.github.io/sensei",
         "external": true,
-        "featured": 3,
+        "featured": 2,
         "stack": ["Svelte", "Gemini"],
         "repo": "sensei",
         "topics": ["japanese", "language-learning", "srs", "gemini", "svelte"]
@@ -151,7 +151,6 @@
         "category": "Images",
         "href": "https://fs-frost.github.io/vision",
         "external": true,
-        "featured": 2,
         "stack": ["JavaScript"],
         "repo": "vision",
         "topics": ["3d-scanning", "webxr", "webgpu", "3d-reconstruction"]
@@ -166,6 +165,7 @@
         "category": "Images",
         "href": "https://fs-frost.github.io/qr-detector",
         "external": true,
+        "featured": 6,
         "stack": ["Svelte"],
         "repo": "qr-detector",
         "topics": ["qr-code", "barcode", "camera", "pwa", "offline-first", "svelte"]
@@ -233,7 +233,7 @@
         "category": "Productivity",
         "href": "https://fs-frost.github.io/pidief",
         "external": true,
-        "featured": 5,
+        "featured": 4,
         "stack": ["Svelte"],
         "repo": "pidief",
         "topics": ["pdf", "pdf-tools", "pwa", "offline-first", "svelte"]
@@ -248,6 +248,7 @@
         "category": "SQL",
         "href": "https://fs-frost.github.io/sql-playground",
         "external": true,
+        "featured": 5,
         "stack": ["Svelte"],
         "repo": "sql-playground",
         "topics": ["sql", "sqlite", "wasm", "pwa", "svelte"]
@@ -262,7 +263,6 @@
         "category": "Translation",
         "href": "https://fs-frost.github.io/asu-web",
         "external": true,
-        "featured": 6,
         "stack": ["Svelte"],
         "repo": "asu-web",
         "topics": ["subtitles", "ass", "fansub", "svelte"]
