@@ -9,6 +9,7 @@
         "category": "AI",
         "href": "https://fs-frost.github.io/mai-chat",
         "external": true,
+        "featured": 4,
         "stack": ["Svelte"],
         "repo": "mai-chat",
         "topics": ["ai", "llm", "webgpu", "svelte"]
@@ -37,6 +38,7 @@
         "category": "Learning",
         "href": "https://fs-frost.github.io/sensei",
         "external": true,
+        "featured": 3,
         "stack": ["Svelte", "Gemini"],
         "repo": "sensei",
         "topics": ["japanese", "language-learning", "srs", "gemini", "svelte"]
@@ -149,6 +151,7 @@
         "category": "Images",
         "href": "https://fs-frost.github.io/vision",
         "external": true,
+        "featured": 2,
         "stack": ["JavaScript"],
         "repo": "vision",
         "topics": ["3d-scanning", "webxr", "webgpu", "3d-reconstruction"]
@@ -215,6 +218,7 @@
         "category": "Productivity",
         "href": "https://fs-frost.github.io/mai-docs",
         "external": true,
+        "featured": 1,
         "stack": ["Svelte"],
         "repo": "mai-docs",
         "topics": ["office", "documents", "spreadsheet", "presentations", "pwa", "offline-first", "svelte"]
@@ -229,6 +233,7 @@
         "category": "Productivity",
         "href": "https://fs-frost.github.io/pidief",
         "external": true,
+        "featured": 5,
         "stack": ["Svelte"],
         "repo": "pidief",
         "topics": ["pdf", "pdf-tools", "pwa", "offline-first", "svelte"]
@@ -257,6 +262,7 @@
         "category": "Translation",
         "href": "https://fs-frost.github.io/asu-web",
         "external": true,
+        "featured": 6,
         "stack": ["Svelte"],
         "repo": "asu-web",
         "topics": ["subtitles", "ass", "fansub", "svelte"]
